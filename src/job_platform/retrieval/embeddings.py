@@ -69,15 +69,21 @@ class GeminiEmbedder:
         client: Any | None = None,
         batch_size: int = 20,
     ) -> None:
+        self._settings = settings
         self.model_name = settings.gemini_embedding_model
         self.dimension = settings.embedding_dimension
         self.batch_size = batch_size
-        self._client = client or genai.Client(
-            api_key=settings.require_gemini_api_key()
-        )
+        self._client = client
+
+    def _get_client(self) -> Any:
+        if self._client is None:
+            self._client = genai.Client(
+                api_key=self._settings.require_gemini_api_key()
+            )
+        return self._client
 
     def _embed_batch(self, texts: list[str], task_type: str) -> list[list[float]]:
-        response = self._client.models.embed_content(
+        response = self._get_client().models.embed_content(
             model=self.model_name,
             contents=texts,
             config=types.EmbedContentConfig(

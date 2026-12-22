@@ -25,7 +25,7 @@ class Settings(BaseSettings):
     gemini_api_key: str | None = None
     gemini_embedding_model: str = "gemini-embedding-001"
     embedding_dimension: int = Field(default=768, gt=0)
-    gemini_chat_model: str = "gemini-2.5-flash"
+    gemini_chat_model: str = "gemini-3.5-flash-lite"
 
     # Retrieval & Reranking
     cross_encoder_model: str = "ms-marco-MiniLM-L-12-v2"

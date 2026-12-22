@@ -1,0 +1,89 @@
+[
+  {
+    "case_id": "eval-rag-mid",
+    "description": "Mid-level AI/RAG Engineer with 2 years experience seeking remote/hybrid Python + Qdrant roles",
+    "profile": {
+      "candidate_id": "eval-cand-1",
+      "target_roles": ["AI Engineer", "RAG Engineer"],
+      "skills": ["Python", "FastAPI", "RAG", "Qdrant", "Embeddings", "Docker"],
+      "years_experience": 2.0,
+      "preferred_work_modes": ["remote", "hybrid"],
+      "min_salary": 95000,
+      "summary": "Build retrieval-augmented generation workflows, embeddings, and FastAPI backends."
+    },
+    "relevant_grades": {
+      "job-rag-002": 2.0,
+      "job-ml-001": 2.0,
+      "job-fs-009": 1.0
+    }
+  },
+  {
+    "case_id": "eval-mlops-remote",
+    "description": "Remote MLOps & Kubernetes platform engineer",
+    "profile": {
+      "candidate_id": "eval-cand-2",
+      "target_roles": ["MLOps Engineer", "Platform Engineer"],
+      "skills": ["Docker", "Kubernetes", "Python", "CI/CD", "AWS"],
+      "years_experience": 3.0,
+      "preferred_work_modes": ["remote"],
+      "min_salary": 110000,
+      "summary": "Automated ML model deployment, Docker containers, CI/CD, and cloud infrastructure."
+    },
+    "relevant_grades": {
+      "job-mlops-007": 2.0,
+      "job-be-012": 1.0
+    }
+  },
+  {
+    "case_id": "eval-backend-search",
+    "description": "Senior Python & PostgreSQL search backend engineer",
+    "profile": {
+      "candidate_id": "eval-cand-3",
+      "target_roles": ["Senior Backend Engineer", "Python Engineer"],
+      "skills": ["Python", "FastAPI", "PostgreSQL", "Qdrant", "Docker", "Redis"],
+      "years_experience": 5.0,
+      "preferred_work_modes": ["remote", "onsite"],
+      "min_salary": 100000,
+      "summary": "High-throughput Python FastAPI APIs, PostgreSQL, Redis, and Qdrant search services."
+    },
+    "relevant_grades": {
+      "job-be-012": 2.0,
+      "job-be-003": 2.0,
+      "job-api-014": 1.0
+    }
+  },
+  {
+    "case_id": "eval-data-streaming",
+    "description": "Remote Data Engineer working with Spark, Airflow, and Kafka",
+    "profile": {
+      "candidate_id": "eval-cand-4",
+      "target_roles": ["Data Engineer"],
+      "skills": ["Python", "SQL", "Apache Spark", "Apache Airflow", "Kafka"],
+      "years_experience": 3.0,
+      "preferred_work_modes": ["remote"],
+      "min_salary": 100000,
+      "summary": "Batch and streaming ingestion pipelines using Spark, Kafka, and Airflow."
+    },
+    "relevant_grades": {
+      "job-de-005": 2.0,
+      "job-ds-008": 1.0
+    }
+  },
+  {
+    "case_id": "eval-entry-ml",
+    "description": "Entry-level / junior Python ML candidate",
+    "profile": {
+      "candidate_id": "eval-cand-5",
+      "target_roles": ["Junior AI Engineer", "ML Intern"],
+      "skills": ["Python", "SQL", "Machine Learning", "Git", "FastAPI"],
+      "years_experience": 0.5,
+      "preferred_work_modes": ["hybrid", "onsite", "remote"],
+      "summary": "Early-career engineer interested in applied machine learning, Python APIs, and unit testing."
+    },
+    "relevant_grades": {
+      "job-jr-004": 2.0,
+      "job-intern-011": 2.0,
+      "job-api-014": 1.0
+    }
+  }
+]
